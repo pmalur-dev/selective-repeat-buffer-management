@@ -1,0 +1,337 @@
+/* styles.css - Custom styling for Selective Repeat Buffer Management Model */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1180px;
+}
+
+/* Header Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+    color: #ffffff;
+    padding: 1.5rem 1.8rem;
+    border-radius: 14px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+}
+
+.hero-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.hero-badge {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #f8fafc;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+}
+
+.hero-course {
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #93c5fd;
+    margin: 0 0 0.35rem 0;
+    line-height: 1.2;
+}
+
+.hero-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    margin: 0 0 0.45rem 0;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 0.96rem;
+    color: #dbeafe;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Section Headers */
+.section-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #0f172a;
+}
+
+.section-heading {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 0.65rem 0;
+}
+
+/* Color Legend */
+.legend-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0.6rem 0 1rem 0;
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Frame State Colors */
+.state-received {
+    background: #dbeafe;
+    color: #1e40af;
+    border-color: #93c5fd;
+}
+.dot-received { background: #2563eb; }
+
+.state-buffered {
+    background: #fef3c7;
+    color: #92400e;
+    border-color: #fcd34d;
+}
+.dot-buffered { background: #d97706; }
+
+.state-missing {
+    background: #fee2e2;
+    color: #991b1b;
+    border-color: #fca5a5;
+}
+.dot-missing { background: #dc2626; }
+
+.state-duplicate {
+    background: #ede9fe;
+    color: #5b21b6;
+    border-color: #c4b5fd;
+}
+.dot-duplicate { background: #7c3aed; }
+
+.state-delivered {
+    background: #d1fae5;
+    color: #065f46;
+    border-color: #6ee7b7;
+}
+.dot-delivered { background: #059669; }
+
+.state-out-of-window {
+    background: #e2e8f0;
+    color: #334155;
+    border-color: #94a3b8;
+}
+.dot-out-of-window { background: #475569; }
+
+.state-waiting {
+    background: #f8fafc;
+    color: #475569;
+    border-color: #cbd5e1;
+}
+.dot-waiting { background: #94a3b8; }
+
+/* Buffer & Window Visualization Container */
+.viz-wrapper {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 1.15rem;
+    margin-bottom: 1rem;
+    color: #0f172a;
+}
+
+.viz-row-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #475569;
+    margin-bottom: 0.55rem;
+}
+
+.slot-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    align-items: stretch;
+}
+
+.window-box {
+    background: #ffffff;
+    border: 2px dashed #2563eb;
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    margin-top: 0.75rem;
+}
+
+.window-box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.window-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1e40af;
+}
+
+.window-meta {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #334155;
+    background: #eff6ff;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid #bfdbfe;
+}
+
+.frame-card {
+    min-width: 96px;
+    padding: 0.65rem 0.8rem;
+    border-radius: 10px;
+    border: 1.5px solid;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.05);
+}
+
+.frame-num {
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.frame-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-top: 0.2rem;
+}
+
+/* Active Event Banner */
+.event-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    color: #0f172a;
+    margin-bottom: 0.9rem;
+}
+
+.event-pill {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border: 1px solid;
+}
+
+/* Output Info Cards */
+.output-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    height: 100%;
+    color: #0f172a;
+}
+
+.output-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin-bottom: 0.3rem;
+}
+
+.output-value {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+/* Status Banner */
+.status-ok {
+    background: #ecfdf5;
+    border: 1px solid #6ee7b7;
+    color: #065f46;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 0.9rem;
+}
+
+.status-wait {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    color: #92400e;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 0.9rem;
+}
+
+/* Test Case Cards */
+.tc-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.9rem 1.05rem;
+    margin-bottom: 0.65rem;
+    color: #0f172a;
+}
+
+.tc-pass {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #6ee7b7;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.tc-fail {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
